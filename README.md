@@ -1,16 +1,15 @@
-## Hi there 👋
-
-<!--
-**lost-shubh/lost-shubh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+# Hi, I'm Shubh Gupta
+B.Tech Mathematics & Computing student focused on Data, Machine Learning, and open-source development.
+## Currently learning
+- Python, NumPy, Pandas, SQL
+- Data analysis and visualization
+- Machine learning with scikit-learn
+- Git, GitHub, testing, and open-source workflows
+## Goals for 2027
+- Build reproducible Data/ML projects
+- Contribute to Python and Data/ML open-source projects
+- Prepare a strong Google Summer of Code proposal
+## Featured work
+- Geopolitical Narrative System — NLP-based analysis of geopolitical misinformation
+## Tech
+`Python` `Pandas` `NumPy` `scikit-learn` `SQL` `Git` `GitHub`
